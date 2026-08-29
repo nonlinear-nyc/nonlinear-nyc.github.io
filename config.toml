@@ -1,7 +1,11 @@
-baseURL = "https://nonlinear.nyc/"
+baseURL = "https://nonlinear.nyc/personal/"
 languageCode = "en-us"
-title = "Nonlinear"
+title = "Nonlinear — Personal"
 publishDir = "docs"
+relativeURLs = true
+
+[security]
+allowContent = ['text/markdown', 'text/html']
 
 [markup]
 ignoreLogs = ['warning-goldmark-raw-html']
