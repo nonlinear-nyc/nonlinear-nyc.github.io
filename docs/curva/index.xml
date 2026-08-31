@@ -1,22 +1,195 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>Nonlinear — Personal – Curva</title><link>https://nonlinear.nyc/personal/curva/</link><description>Podcast Curva</description><language>pt-BR</language><itunes:author>Nicholas Frota</itunes:author><itunes:explicit>no</itunes:explicit><item><title>Marx in the Anthropocene - Episódio 2</title><link>https://nonlinear.nyc/personal/curva/002/</link><guid>https://nonlinear.nyc/personal/curva/002/</guid><pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate><description><![CDATA[
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Nonlinear — Personal – Curva</title>
+    <link>https://nonlinear.nyc/personal/curva/</link>
+    <description>Podcast Curva</description>
+    <language>pt-BR</language>
+    <itunes:author>Nicholas Frota</itunes:author>
+    <itunes:explicit>no</itunes:explicit>
+
+    
+      
+        
+        
+        
+        
+          
+          
+          
+          
+        
+        <item>
+          <title>Marx in the Anthropocene - Episódio 2</title>
+          <link>https://nonlinear.nyc/personal/curva/002/</link>
+          <guid>https://nonlinear.nyc/personal/curva/002/</guid>
+          <pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
+          <description><![CDATA[
             <p>Exemplo de template para episódio do podcast, incluindo campos essenciais e conteúdo variado.</p>
             <a href="https://nonlinear.nyc/personal/curva/002/"><img src="https://nonlinear.nyc/personal/images/covers/002.jpg" alt="Marx in the Anthropocene - Episódio 2" /></a>
-          ]]></description><itunes:language>pt-BR</itunes:language><enclosure url="https://nonlinear.nyc/audio/002.mp3" length="" type="audio/mpeg"/></item><item><title>War in the Age of Intelligent Machines - Episódio 1</title><link>https://nonlinear.nyc/personal/curva/010/</link><guid>https://nonlinear.nyc/personal/curva/010/</guid><pubDate>Thu, 21 Aug 2025 00:00:00 +0000</pubDate><description><![CDATA[
+          ]]></description>
+          <itunes:language>pt-BR</itunes:language>
+
+          
+          <enclosure url="https://nonlinear.nyc/audio/002.mp3" length="" type="audio/mpeg"/>
+          
+        </item>
+      
+        
+        
+        
+        
+          
+          
+          
+          
+        
+        <item>
+          <title>War in the Age of Intelligent Machines - Episódio 1</title>
+          <link>https://nonlinear.nyc/personal/curva/010/</link>
+          <guid>https://nonlinear.nyc/personal/curva/010/</guid>
+          <pubDate>Thu, 21 Aug 2025 00:00:00 +0000</pubDate>
+          <description><![CDATA[
             <p>Template de episódio sobre guerra e tecnologia, com conteúdo variado para testar o layout.</p>
             <a href="https://nonlinear.nyc/personal/curva/010/"><img src="https://nonlinear.nyc/personal/images/covers/010.jpg" alt="War in the Age of Intelligent Machines - Episódio 1" /></a>
-          ]]></description><itunes:language>pt-BR</itunes:language><enclosure url="https://nonlinear.nyc/audio/010.mp3" length="" type="audio/mpeg"/></item><item><title>Capital is Dead - Episódio 2</title><link>https://nonlinear.nyc/personal/curva/005/</link><guid>https://nonlinear.nyc/personal/curva/005/</guid><pubDate>Sun, 17 Aug 2025 00:00:00 +0000</pubDate><description><![CDATA[
+          ]]></description>
+          <itunes:language>pt-BR</itunes:language>
+
+          
+          <enclosure url="https://nonlinear.nyc/audio/010.mp3" length="" type="audio/mpeg"/>
+          
+        </item>
+      
+        
+        
+        
+        
+          
+          
+          
+          
+        
+        <item>
+          <title>Capital is Dead - Episódio 2</title>
+          <link>https://nonlinear.nyc/personal/curva/005/</link>
+          <guid>https://nonlinear.nyc/personal/curva/005/</guid>
+          <pubDate>Sun, 17 Aug 2025 00:00:00 +0000</pubDate>
+          <description><![CDATA[
             <p>Template de episódio sobre Capital is Dead, com conteúdo variado para testar o layout.</p>
             <a href="https://nonlinear.nyc/personal/curva/005/"><img src="https://nonlinear.nyc/personal/images/covers/005.jpg" alt="Capital is Dead - Episódio 2" /></a>
-          ]]></description><itunes:language>pt-BR</itunes:language><enclosure url="https://nonlinear.nyc/audio/005.mp3" length="" type="audio/mpeg"/></item><item><title>Capital is Dead - Episódio 1</title><link>https://nonlinear.nyc/personal/curva/004/</link><guid>https://nonlinear.nyc/personal/curva/004/</guid><pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate><description><![CDATA[
+          ]]></description>
+          <itunes:language>pt-BR</itunes:language>
+
+          
+          <enclosure url="https://nonlinear.nyc/audio/005.mp3" length="" type="audio/mpeg"/>
+          
+        </item>
+      
+        
+        
+        
+        
+          
+          
+          
+          
+        
+        <item>
+          <title>Capital is Dead - Episódio 1</title>
+          <link>https://nonlinear.nyc/personal/curva/004/</link>
+          <guid>https://nonlinear.nyc/personal/curva/004/</guid>
+          <pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate>
+          <description><![CDATA[
             <p>Template de episódio sobre Capital is Dead, com exemplos de conteúdo variado para testar o layout.</p>
             <a href="https://nonlinear.nyc/personal/curva/004/"><img src="https://nonlinear.nyc/personal/images/covers/004.jpg" alt="Capital is Dead - Episódio 1" /></a>
-          ]]></description><itunes:language>pt-BR</itunes:language><enclosure url="https://nonlinear.nyc/audio/004.mp3" length="" type="audio/mpeg"/></item><item><title>Circular Design - Episódio 2</title><link>https://nonlinear.nyc/personal/curva/008/</link><guid>https://nonlinear.nyc/personal/curva/008/</guid><pubDate>Wed, 13 Aug 2025 00:00:00 +0000</pubDate><description><![CDATA[
+          ]]></description>
+          <itunes:language>pt-BR</itunes:language>
+
+          
+          <enclosure url="https://nonlinear.nyc/audio/004.mp3" length="" type="audio/mpeg"/>
+          
+        </item>
+      
+        
+        
+        
+        
+          
+          
+          
+          
+        
+        <item>
+          <title>Circular Design - Episódio 2</title>
+          <link>https://nonlinear.nyc/personal/curva/008/</link>
+          <guid>https://nonlinear.nyc/personal/curva/008/</guid>
+          <pubDate>Wed, 13 Aug 2025 00:00:00 +0000</pubDate>
+          <description><![CDATA[
             <p>Template de episódio sobre Circular Design, com exemplos de conteúdo variado para testar o layout.</p>
             <a href="https://nonlinear.nyc/personal/curva/008/"><img src="https://nonlinear.nyc/personal/images/covers/008.jpg" alt="Circular Design - Episódio 2" /></a>
-          ]]></description><itunes:language>pt-BR</itunes:language><enclosure url="https://nonlinear.nyc/audio/008.mp3" length="" type="audio/mpeg"/></item><item><title>Permutation City - Episódio 1</title><link>https://nonlinear.nyc/personal/curva/006/</link><guid>https://nonlinear.nyc/personal/curva/006/</guid><pubDate>Tue, 12 Aug 2025 00:00:00 +0000</pubDate><description><![CDATA[
+          ]]></description>
+          <itunes:language>pt-BR</itunes:language>
+
+          
+          <enclosure url="https://nonlinear.nyc/audio/008.mp3" length="" type="audio/mpeg"/>
+          
+        </item>
+      
+        
+        
+        
+        
+          
+          
+          
+          
+        
+        <item>
+          <title>Permutation City - Episódio 1</title>
+          <link>https://nonlinear.nyc/personal/curva/006/</link>
+          <guid>https://nonlinear.nyc/personal/curva/006/</guid>
+          <pubDate>Tue, 12 Aug 2025 00:00:00 +0000</pubDate>
+          <description><![CDATA[
             <p>Template de episódio sobre Permutation City, com conteúdo variado para testar o layout.</p>
             <a href="https://nonlinear.nyc/personal/curva/006/"><img src="https://nonlinear.nyc/personal/images/covers/006.jpg" alt="Permutation City - Episódio 1" /></a>
-          ]]></description><itunes:language>pt-BR</itunes:language><enclosure url="https://nonlinear.nyc/audio/006.mp3" length="" type="audio/mpeg"/></item><item><title>Circular Design - Episódio 1</title><link>https://nonlinear.nyc/personal/curva/007/</link><guid>https://nonlinear.nyc/personal/curva/007/</guid><pubDate>Sun, 10 Aug 2025 00:00:00 +0000</pubDate><description><![CDATA[
+          ]]></description>
+          <itunes:language>pt-BR</itunes:language>
+
+          
+          <enclosure url="https://nonlinear.nyc/audio/006.mp3" length="" type="audio/mpeg"/>
+          
+        </item>
+      
+        
+        
+        
+        
+          
+          
+          
+          
+        
+        <item>
+          <title>Circular Design - Episódio 1</title>
+          <link>https://nonlinear.nyc/personal/curva/007/</link>
+          <guid>https://nonlinear.nyc/personal/curva/007/</guid>
+          <pubDate>Sun, 10 Aug 2025 00:00:00 +0000</pubDate>
+          <description><![CDATA[
             <p>Template de episódio sobre Circular Design, com conteúdo variado para testar o layout.</p>
             <a href="https://nonlinear.nyc/personal/curva/007/"><img src="https://nonlinear.nyc/personal/images/covers/007.jpg" alt="Circular Design - Episódio 1" /></a>
-          ]]></description><itunes:language>pt-BR</itunes:language><enclosure url="https://nonlinear.nyc/audio/007.mp3" length="" type="audio/mpeg"/></item></channel></rss>
+          ]]></description>
+          <itunes:language>pt-BR</itunes:language>
+
+          
+          <enclosure url="https://nonlinear.nyc/audio/007.mp3" length="" type="audio/mpeg"/>
+          
+        </item>
+      
+    
+
+  </channel>
+</rss>
