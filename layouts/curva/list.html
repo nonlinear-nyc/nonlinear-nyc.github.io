@@ -46,11 +46,11 @@
     <div class="topic">
       <div class="cover">
         {{ if $topic.cover }}
-        <img src="{{ $topic.cover }}" alt="{{ $topic.name }}">
+        <img src="{{ $topic.cover | absURL }}" alt="{{ $topic.name }}">
         {{ else if and (isset $topic "books") (gt (len $topic.books) 0) }}
         {{ $books := $topic.books }}
         {{ $randomBook := index $books (mod (now.Unix) (len $books)) }}
-        <img src="{{ $randomBook.cover }}" alt="{{ $randomBook.title }}">
+        <img src="{{ $randomBook.cover | absURL }}" alt="{{ $randomBook.title }}">
         {{ end }}
       </div>
       <div class="content">

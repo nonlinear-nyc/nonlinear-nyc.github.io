@@ -1,7 +1,7 @@
 
 
 <section class="recap{{ if .Get "end" }} end{{ end }}" aria-label="{{ .Get "title" }}"
-{{ if .Get "image" }}style="background-image: url(/images/recap/{{ .Get "image" }}); background-repeat: repeat; background-size: cover; background-position: center;"{{ end }}>
+{{ $img := printf "images/recap/%s" (.Get "image") | absURL }}{{ if .Get "image" }}style="background-image: url({{ $img }}); background-repeat: repeat; background-size: cover; background-position: center;"{{ end }}>
 
 <div class="header">
  <div class="titles">

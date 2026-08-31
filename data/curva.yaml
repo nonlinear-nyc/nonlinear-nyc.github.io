@@ -4,7 +4,7 @@ marx-in-the-anthropocene:
   language: "pt-br"
   author: "Kohei Saito"
   url: "https://www.cambridge.org/core/books/karl-marx-in-the-anthropocene/7766884B0F50109BDFF1B5B4E3D9AB83"
-  cover: "/images/curva/marx-in-the-anthropocene.jpg"
+  cover: "images/curva/marx-in-the-anthropocene.jpg"
   description: "Marx revisto sob a ótica ecológica, conectando metabolismo social e crise ambiental"
 
 capital-is-dead:
@@ -13,7 +13,7 @@ capital-is-dead:
   language: "pt-br"
   author: "McKenzie Wark"
   url: "https://www.versobooks.com/books/2924-capital-is-dead"
-  cover: "/images/curva/capital-is-dead.jpg"
+  cover: "images/curva/capital-is-dead.jpg"
   description: "Vivemos além do capitalismo, onde informação e vetores digitais dominam"
 
 permutation-city:
@@ -22,7 +22,7 @@ permutation-city:
   language: "pt-br"
   author: "Greg Egan"
   url: "https://www.goodreads.com/book/show/156784.Permutation_City"
-  cover: "/images/curva/permutation-city.jpg"
+  cover: "images/curva/permutation-city.jpg"
   description: "Ficção científica sobre identidade, consciência e realidades simuladas"
 
 war-in-the-age-of-intelligent-machines:
@@ -31,7 +31,7 @@ war-in-the-age-of-intelligent-machines:
   language: "pt-br"
   author: "Manuel De Landa"
   url: "https://mitpress.mit.edu/9780262540551/war-in-the-age-of-intelligent-machines/"
-  cover: "/images/curva/war-in-the-age-of-intelligent-machines.jpg"
+  cover: "images/curva/war-in-the-age-of-intelligent-machines.jpg"
   description: "Como máquinas inteligentes mudaram estratégias e a lógica da guerra"
 
 circular-design:
@@ -42,21 +42,21 @@ circular-design:
     - title: "Cradle to Cradle"
       author: "Michael Braungart & William McDonough"
       url: "https://mcdonough.com/cradle-to-cradle/"
-      cover: "/images/curva/cradle-to-cradle.jpg"
+      cover: "images/curva/cradle-to-cradle.jpg"
     - title: "Shaping Things"
       author: "Bruce Sterling"
       url: "https://mitpress.mit.edu/9780262693264/shaping-things/"
-      cover: "/images/curva/shaping-things.jpg"
+      cover: "images/curva/shaping-things.jpg"
     - title: "Simulacra and Simulation"
       author: "Jean Baudrillard"
       url: "https://www.press.umich.edu/130395/simulacra_and_simulation"
-      cover: "/images/curva/simulacra-and-simulation.jpg"
+      cover: "images/curva/simulacra-and-simulation.jpg"
     - title: "The Circular Economy Handbook"
       author: "Peter Lacy & Jessica Long"
       url: "https://www.palgrave.com/gp/book/9781349945580"
-      cover: "/images/curva/the-circular-economy-handbook.jpg"
+      cover: "images/curva/the-circular-economy-handbook.jpg"
     - title: "The Circular Economy"
       author: "Walter Stahel"
       url: "https://www.routledge.com/The-Circular-Economy/Stahel/p/book/9780367200145"
-      cover: "/images/curva/the-circular-economy.jpg"
+      cover: "images/curva/the-circular-economy.jpg"
   description: "Estudo sobre design para eliminar desperdício e regenerar sistemas naturais"

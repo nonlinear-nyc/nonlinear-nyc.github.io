@@ -20,7 +20,7 @@
 				<p>{{ $topic.descricao }}</p>
 				<p>Tipo: {{ $topic.type }}</p>
 				<a href="{{ $topic.url }}">
-					<img src="{{ $topic.cover }}" alt="{{ $topic.nome }}">
+					<img src="{{ $topic.cover | absURL }}" alt="{{ $topic.nome }}">
 				</a>
 				<ul class="episodes">
 					{{ $liveSorted := sort (where $posts "Params.status" "live") "Date" "desc" }}
@@ -53,7 +53,7 @@
 						<h3>{{ .title }}</h3>
 						<h4><em>{{ .author }}</em></h4>
 						<a href="{{ .url }}">
-							<img src="{{ .cover }}" alt="{{ .title }}">
+							<img src="{{ .cover | absURL }}" alt="{{ .title }}">
 						</a>
 						<ul class="episodes">
 							{{ $bookPosts := where $posts "Params.topic" $slug }}

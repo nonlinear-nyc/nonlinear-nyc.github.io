@@ -16,9 +16,9 @@
   {{ $png := printf "static/images/illos/%s.png" $pick }}
   {{ $img := "" }}
   {{ if (fileExists $jpg) }}
-    {{ $img = printf "/images/illos/%s.jpg" $pick }}
+    {{ $img = printf "images/illos/%s.jpg" $pick | absURL }}
   {{ else if (fileExists $png) }}
-    {{ $img = printf "/images/illos/%s.png" $pick }}
+    {{ $img = printf "images/illos/%s.png" $pick | absURL }}
   {{ end }}
   <a href="{{ .RelPermalink }}" class="preview" style="background-image: url('{{ $img }}')">
   </a>

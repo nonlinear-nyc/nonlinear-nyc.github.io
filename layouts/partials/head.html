@@ -29,11 +29,11 @@
   <!-- Dynamically included fonts -->
   {{ with .Params.fonts }}
     {{ range . }}
-      <link rel="preload" as="font" href="{{ printf "/fonts/%s.woff2" . }}" type="font/woff2" crossorigin>
+      <link rel="preload" as="font" href="{{ printf "fonts/%s.woff2" . | absURL }}" type="font/woff2" crossorigin>
       <style>
         @font-face {
           font-family: '{{ . }}';
-          src: url('{{ printf "/fonts/%s.woff2" . }}') format('woff2');
+          src: url('{{ printf "fonts/%s.woff2" . | absURL }}') format('woff2');
           font-weight: 400;
           font-style: normal;
           font-display: swap;
@@ -87,7 +87,7 @@
     {{ end }}
 
   {{/* Open Graph image logic simplificado: cover > slug.(webp|jpg|png) > illos > live.jpg */}}
-  {{ $ogImage := "/images/covers/live.jpg" }}
+  {{ $ogImage := "images/covers/live.jpg" | absURL }}
   {{ if .Params.cover }}
     {{ $extensions := slice "webp" "jpg" "png" "gif" }}
     {{ range $extensions }}
