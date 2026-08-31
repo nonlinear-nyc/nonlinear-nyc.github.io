@@ -2,7 +2,7 @@ baseURL = "https://nonlinear.nyc/personal/"
 languageCode = "en-us"
 title = "Nonlinear — Personal"
 publishDir = "docs"
-relativeURLs = true
+relativeURLs = false
 
 [security]
 allowContent = ['text/markdown', 'text/html']
