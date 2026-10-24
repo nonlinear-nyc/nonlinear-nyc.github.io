@@ -1,4 +1,4 @@
-baseURL = "https://nonlinear.nyc/personal/"
+baseURL = "https://nonlinear.nyc/"
 languageCode = "en-us"
 title = "Nonlinear — Personal"
 publishDir = "docs"
