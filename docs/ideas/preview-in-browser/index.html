@@ -1,17 +1,385 @@
-<!doctype html><html lang=en class="single no-js preview-in-browser live ideas single"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name=apple-mobile-web-app-capable content="yes"><meta name=apple-mobile-web-app-status-bar-style content="black-translucent"><meta name=color-scheme content="dark light"><meta name=theme-color content="#000000"><title>Preview in Browser VSCode Extension</title><meta content="Nicholas Frota" name=author><link rel=preload as=font href=https://nonlinear.nyc/fonts/safiro-medium.woff2 type=font/woff2 crossorigin><style>@font-face{font-family:safiro-medium;src:url(https://nonlinear.nyc/fonts/safiro-medium.woff2)format('woff2');font-weight:400;font-style:normal;font-display:swap}</style><link rel=stylesheet href=/css/main.231685cbc0659cc2d7616a40e49483847916ee44722f457a9280baec690b2366.css><meta property="og:image" content="https://nonlinear.nyc/images/covers/live.jpg"><meta property="og:description" content="VSCode extension for quickly previewing HTML and web content in the browser"><script src=/js/global/mermaid.min.js></script><script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:!1,theme:"forest",flowchart:{curve:"monotoneY"}}),document.querySelectorAll("pre code.language-mermaid").forEach(e=>{const n=e.parentElement,s=e.textContent,t=document.createElement("div");t.className="mermaid",t.textContent=s,n.replaceWith(t)}),mermaid.run()})</script><script defer data-domain=nonlinear.nyc src=https://analytics.nonlinear.nyc/js/script.js></script></head><body><main class=container><a href=javascript:void(0) class="mice credits-open"></a><article class=content><p>A vscode extension that automatically opens browser page of any HTML or Markdown. Works with Hugo and Storybook.</p><h2 id=installation>Installation</h2><pre tabindex=0><code>code --install-extension https://github.com/nonlinear/nonlinear.github.io/raw/main/.vscode/extensions/preview-in-browser/preview-in-browser-latest.vsix
-</code></pre><p>or <a href=https://github.com/nonlinear/nonlinear.github.io/raw/main/.vscode/extensions/preview-in-browser/preview-in-browser-latest.vsix>Download .vsix</a></p><h2 id=hugo-flow>Hugo flow</h2><pre tabindex=0><code class=language-mermaid data-lang=mermaid>flowchart LR
+
+
+<!doctype html>
+<html
+    lang="en"
+    class="single no-js preview-in-browser live ideas single
+    "
+>
+
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1319&amp;path=livereload" data-no-instant defer></script>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+
+  
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  
+
+  
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#000000" />
+
+  <title>Preview in Browser VSCode Extension</title>
+  <meta content="Nicholas Frota" name="author" />
+  
+  
+    
+      <link rel="preload" as="font" href="http://localhost:1319/fonts/safiro-medium.woff2" type="font/woff2" crossorigin>
+      <style>
+        @font-face {
+          font-family: 'safiro-medium';
+          src: url('http://localhost:1319/fonts/safiro-medium.woff2') format('woff2');
+          font-weight: 400;
+          font-style: normal;
+          font-display: swap;
+        }
+      </style>
+    
+  
+
+  
+  
+  <link rel="stylesheet" href="/css/main.e23c07571f165cadbe740ee5850a70a881f91f691d09eae7d9a04272c5af963d.css" />
+
+  
+
+
+  
+  
+  
+  
+
+  
+
+    
+    
+    
+    
+    
+
+  
+  
+  
+    
+    
+    
+      
+      
+    
+      
+      
+    
+      
+      
+    
+      
+      
+    
+    
+  
+  <meta property="og:image" content="http://localhost:1319/images/covers/live.jpg" />
+  <meta property="og:description" content="VSCode extension for quickly previewing HTML and web content in the browser" />
+
+  
+  <script src="/js/global/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'forest',
+        flowchart: {
+          curve: 'monotoneY'
+        }
+      });
+
+      
+      document.querySelectorAll('pre code.language-mermaid').forEach((block) => {
+        const pre = block.parentElement;
+        const code = block.textContent;
+        const div = document.createElement('div');
+        div.className = 'mermaid';
+        div.textContent = code;
+        pre.replaceWith(div);
+      });
+
+      mermaid.run();
+    });
+  </script>
+
+  
+  <script defer data-domain="nonlinear.nyc" src="https://analytics.nonlinear.nyc/js/script.js"></script>
+
+</head>
+
+    <body>
+
+        <main class="container">
+
+                <a href="javascript:void(0)" class="mice credits-open"></a>
+            <article class="content">
+                    
+                        <p>A vscode extension that automatically opens browser page of any HTML or Markdown. Works with Hugo and Storybook.</p>
+<h2 id="installation">Installation</h2>
+<pre tabindex="0"><code>code --install-extension https://github.com/nonlinear/nonlinear.github.io/raw/main/.vscode/extensions/preview-in-browser/preview-in-browser-latest.vsix
+</code></pre><p>or <a href="https://github.com/nonlinear/nonlinear.github.io/raw/main/.vscode/extensions/preview-in-browser/preview-in-browser-latest.vsix">Download .vsix</a></p>
+<h2 id="hugo-flow">Hugo flow</h2>
+<pre tabindex="0"><code class="language-mermaid" data-lang="mermaid">flowchart LR
     A([nonlinear opens file]) --&gt; B{In content/ folder?}
     B -- No --&gt; Z[Do nothing]
     B -- Yes --&gt; C{Hugo server running?}
     C -- No --&gt; D[Start Hugo server]
     D --&gt; E([Open Simple Browser])
     C -- Yes --&gt; E
-</code></pre><h2 id=storybook-flow>Storybook flow</h2><pre tabindex=0><code class=language-mermaid data-lang=mermaid>flowchart LR
+</code></pre><h2 id="storybook-flow">Storybook flow</h2>
+<pre tabindex="0"><code class="language-mermaid" data-lang="mermaid">flowchart LR
     A([nonlinear opens component]) --&gt; B{Is .stories file?}
     B -- No --&gt; Z[Do nothing]
     B -- Yes --&gt; C{Storybook running?}
     C -- No --&gt; D[Start Storybook]
     D --&gt; E([Open Simple Browser])
     C -- Yes --&gt; E
-</code></pre><h2 id=roadmap>Roadmap</h2><ul><li>Simple Browser on a separate tab column</li><li>Publish on vscode marketplace?</li></ul><h2 id=contact>Contact</h2><ul><li><a href=https://nonlinear.nyc>nonlinear.nyc</a></li><li><a href=https://signal.me/#eu/ODSgom5zXKVGxKUAeUs9wj9RpQRLfASDu0HIMzNZGX9FxHMN_sRD1qvHi8HELswi>Contact me on signal</a> (it&rsquo;s all signal and only signal)</li></ul><a href=javascript:void(0) class="curtain-credits credits-close"></a></article><aside id=credits><a href=javascript:void(0) class="mice credits-close"></a><div id=qrdisplay></div><h2>Preview in Browser VSCode Extension</h2><p class=date>live 9 months ago</p><div class=description>VSCode extension for quickly previewing HTML and web content in the browser</div><section class=tags><a class=tooltip data-tooltip-id=microlink>Microlink</a><div class=popover id=microlink style=display:none><p>Structured and normalized data from Open Graph, Microdata, RDFa, Twitter Cards, JSON-LD, HTML, and more</p><a href=https://microlink.io class=actions target=_blank rel=noopener>Visit page</a></div><a class=tooltip data-tooltip-id=qrcode.min>QRCode</a><div class=popover id=qrcode.min style=display:none><p>A JavaScript library for generating QR codes in client-side web applications</p><a href=https://davidshimjs.github.io/qrcodejs/ class=actions target=_blank rel=noopener>Visit page</a></div><a class=tooltip data-tooltip-id=tippy.min>Tippy</a><div class=popover id=tippy.min style=display:none><p>A lightweight, highly customizable tooltip and popover library powered by Popper.js</p><a href=https://atomiks.github.io/tippyjs/ class=actions target=_blank rel=noopener>Visit page</a></div></section><section class=references></section><section class=share><a href=javascript:void(0) id=share>Share this page</a>
-<a href=https://nonlinear.nyc/>About nonlinear</a></section></div></div><script src=https://nonlinear.nyc/js/global/qrcode.min.js></script><script>var qrcode=new QRCode(document.getElementById("qrdisplay"),{text:"https://nonlinear.nyc/ideas/preview-in-browser/",width:100,height:100,colorDark:"#000000",colorLight:"#ffffcc",correctLevel:QRCode.CorrectLevel.H})</script><script>document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector("main.container");document.querySelectorAll(".credits-open").forEach(t=>{t.addEventListener("click",t=>{t.preventDefault(),e.classList.add("open-credits")})}),document.querySelectorAll(".credits-close").forEach(t=>{t.addEventListener("click",t=>{t.preventDefault(),e.classList.remove("open-credits")})})})</script><script>navigator.share&&(document.getElementById("share").style.display="block",document.getElementById("share").addEventListener("click",async()=>{try{await navigator.share({title:document.title,text:"Check this out!",url:window.location.href})}catch(e){console.error("Error sharing:",e)}}))</script></aside></main><script>document.addEventListener("DOMContentLoaded",()=>{const e=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent);e&&setTimeout(()=>{window.scrollTo(0,1)},100)})</script><script>document.documentElement.classList.remove("no-js"),document.documentElement.classList.add("js")</script><script src=https://nonlinear.nyc/js/global/popper.min.js></script><script src=https://nonlinear.nyc/js/global/tippy-bundle.umd.min.js></script></body></html>
+</code></pre><h2 id="roadmap">Roadmap</h2>
+<ul>
+<li>Simple Browser on a separate tab column</li>
+<li>Publish on vscode marketplace?</li>
+</ul>
+<h2 id="contact">Contact</h2>
+<ul>
+<li><a href="https://nonlinear.nyc">nonlinear.nyc</a></li>
+<li><a href="https://signal.me/#eu/ODSgom5zXKVGxKUAeUs9wj9RpQRLfASDu0HIMzNZGX9FxHMN_sRD1qvHi8HELswi">Contact me on signal</a> (it&rsquo;s all signal and only signal)</li>
+</ul>
+
+                    
+                    <a href="javascript:void(0)" class="curtain-credits credits-close"></a>
+            </article>
+            <aside id="credits">
+  <a href="javascript:void(0)" class="mice credits-close"></a>
+  <div id="qrdisplay"></div>
+  <h2>Preview in Browser VSCode Extension</h2>
+  <p class="date">
+    
+      
+    
+    
+    
+      live 11 months ago
+    
+  </p>
+    <div class="description">VSCode extension for quickly previewing HTML and web content in the browser</div>
+
+    
+
+    
+    
+    
+
+    
+    
+    
+
+    
+
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+
+    <section class="tags">
+      
+      <a class="tooltip" data-tooltip-id="microlink">Microlink</a>
+
+      <div class="popover" id="microlink" style="display: none">
+        
+        <p>Structured and normalized data from Open Graph, Microdata, RDFa, Twitter Cards, JSON-LD, HTML, and more</p>
+        
+
+        
+        <a href="https://microlink.io" class="actions" target="_blank" rel="noopener">Visit page</a>
+        
+      </div>
+      
+      <a class="tooltip" data-tooltip-id="qrcode.min">QRCode</a>
+
+      <div class="popover" id="qrcode.min" style="display: none">
+        
+        <p>A JavaScript library for generating QR codes in client-side web applications</p>
+        
+
+        
+        <a href="https://davidshimjs.github.io/qrcodejs/" class="actions" target="_blank" rel="noopener">Visit page</a>
+        
+      </div>
+      
+      <a class="tooltip" data-tooltip-id="tippy.min">Tippy</a>
+
+      <div class="popover" id="tippy.min" style="display: none">
+        
+        <p>A lightweight, highly customizable tooltip and popover library powered by Popper.js</p>
+        
+
+        
+        <a href="https://atomiks.github.io/tippyjs/" class="actions" target="_blank" rel="noopener">Visit page</a>
+        
+      </div>
+      
+    </section>
+    <section class="references">
+      
+    </section>
+
+
+    <section class="share">
+      <a href="javascript:void(0)" id="share">
+        Share this page</a>
+        
+        <a href="http://localhost:1319/">
+          About nonlinear
+        </a>
+      </section>
+    </div>
+
+
+  </div>
+  <script src="http://localhost:1319/js/global/qrcode.min.js"></script>
+<script>
+    var qrcode = new QRCode(document.getElementById("qrdisplay"), {
+        text: "http:\/\/localhost:1319\/ideas\/preview-in-browser\/",
+        width: 100,
+        height: 100,
+        colorDark: "#000000",
+        colorLight: "#ffffcc",
+        correctLevel: QRCode.CorrectLevel.H,
+    });
+</script>
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const container = document.querySelector("main.container");
+
+      document.querySelectorAll(".credits-open").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          container.classList.add("open-credits");
+        });
+      });
+
+      document.querySelectorAll(".credits-close").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          container.classList.remove("open-credits");
+        });
+      });
+    });
+  </script>
+  <script>
+    if (navigator.share) {
+      document.getElementById("share").style.display = "block";
+      document.getElementById("share").addEventListener("click", async () => {
+        try {
+          await navigator.share({
+            title: document.title,
+            text: "Check this out!",
+            url: window.location.href,
+          });
+        } catch (err) {
+          console.error("Error sharing:", err);
+        }
+      });
+    }
+  </script>
+</aside>
+
+        </main>
+
+
+
+      <script>
+          document.addEventListener("DOMContentLoaded", () => {
+              const isMobile = /iPhone|iPad|iPod|Android/i.test(
+                  navigator.userAgent,
+              );
+
+              if (isMobile) {
+                  setTimeout(() => {
+                      window.scrollTo(0, 1);
+                  }, 100);
+              }
+          });
+      </script>
+
+      
+
+  
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+<script>
+  document.documentElement.classList.remove("no-js");
+  document.documentElement.classList.add("js");
+</script>
+
+
+
+
+  <script src="http://localhost:1319/js/global/popper.min.js"></script>
+  <script src="http://localhost:1319/js/global/tippy-bundle.umd.min.js"></script>
+
+
+
+
+
+    </body>
+
+
+</html>
+

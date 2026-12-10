@@ -1,4 +1,127 @@
-<!doctype html><html lang=en class="single no-js personal-library draft ideas single"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name=apple-mobile-web-app-capable content="yes"><meta name=apple-mobile-web-app-status-bar-style content="black-translucent"><meta name=color-scheme content="dark light"><meta name=theme-color content="#000000"><title>Personal Library MCP</title><meta content="Nicholas Frota" name=author><link rel=preload as=font href=https://nonlinear.nyc/fonts/safiro-medium.woff2 type=font/woff2 crossorigin><style>@font-face{font-family:safiro-medium;src:url(https://nonlinear.nyc/fonts/safiro-medium.woff2)format('woff2');font-weight:400;font-style:normal;font-display:swap}</style><link rel=stylesheet href=/css/main.231685cbc0659cc2d7616a40e49483847916ee44722f457a9280baec690b2366.css><meta property="og:image" content="https://nonlinear.nyc/images/covers/live.jpg"><meta property="og:description" content="BYOB (Bring Your Own Books) local MCP so you can consult your library as you build your projects"><script src=/js/global/mermaid.min.js></script><script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:!1,theme:"forest",flowchart:{curve:"monotoneY"}}),document.querySelectorAll("pre code.language-mermaid").forEach(e=>{const n=e.parentElement,s=e.textContent,t=document.createElement("div");t.className="mermaid",t.textContent=s,n.replaceWith(t)}),mermaid.run()})</script><script defer data-domain=nonlinear.nyc src=https://analytics.nonlinear.nyc/js/script.js></script></head><body><main class=container><a href=javascript:void(0) class="mice credits-open"></a><article class=content><pre tabindex=0><code class=language-mermaid data-lang=mermaid>graph TD
+
+
+<!doctype html>
+<html
+    lang="en"
+    class="single no-js personal-library draft ideas single
+    "
+>
+
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1319&amp;path=livereload" data-no-instant defer></script>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+
+  
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  
+
+  
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#000000" />
+
+  <title>Personal Library MCP</title>
+  <meta content="Nicholas Frota" name="author" />
+  
+  
+    
+      <link rel="preload" as="font" href="http://localhost:1319/fonts/safiro-medium.woff2" type="font/woff2" crossorigin>
+      <style>
+        @font-face {
+          font-family: 'safiro-medium';
+          src: url('http://localhost:1319/fonts/safiro-medium.woff2') format('woff2');
+          font-weight: 400;
+          font-style: normal;
+          font-display: swap;
+        }
+      </style>
+    
+  
+
+  
+  
+  <link rel="stylesheet" href="/css/main.e23c07571f165cadbe740ee5850a70a881f91f691d09eae7d9a04272c5af963d.css" />
+
+  
+
+
+  
+  
+  
+  
+
+  
+
+    
+    
+    
+    
+    
+
+  
+  
+  
+    
+    
+    
+      
+      
+    
+      
+      
+    
+      
+      
+    
+      
+      
+    
+    
+  
+  <meta property="og:image" content="http://localhost:1319/images/covers/live.jpg" />
+  <meta property="og:description" content="BYOB (Bring Your Own Books) local MCP so you can consult your library as you build your projects" />
+
+  
+  <script src="/js/global/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'forest',
+        flowchart: {
+          curve: 'monotoneY'
+        }
+      });
+
+      
+      document.querySelectorAll('pre code.language-mermaid').forEach((block) => {
+        const pre = block.parentElement;
+        const code = block.textContent;
+        const div = document.createElement('div');
+        div.className = 'mermaid';
+        div.textContent = code;
+        pre.replaceWith(div);
+      });
+
+      mermaid.run();
+    });
+  </script>
+
+  
+  <script defer data-domain="nonlinear.nyc" src="https://analytics.nonlinear.nyc/js/script.js"></script>
+
+</head>
+
+    <body>
+
+        <main class="container">
+
+                <a href="javascript:void(0)" class="mice credits-open"></a>
+            <article class="content">
+                    
+                        <pre tabindex="0"><code class="language-mermaid" data-lang="mermaid">graph TD
     QUERY([research prompt+&lt;br&gt;specific book query]) --&gt; MAP[Read metadata.json]
     MAP --&gt; SIM[Semantic Similarity]
 
@@ -17,13 +140,261 @@
     CLARIFY --&gt; MAP
 
     VEC --&gt; ANSWER([Precise answer from&lt;br&gt;relevant book chunks])
-</code></pre><p><strong>The Map ≠ Territory principle:</strong> Navigate with metadata first, access content only when direction is clear.</p><h3 id=2-delta-updates>2. Delta Updates</h3><p>No full reindexing: The system watches your book folder and only processes what changed.</p><p><strong>Promise:</strong> When you add a new book, only that book gets processed. When you remove one, only that entry gets deleted. No waiting for full reindexing.</p><p><strong>Promise:</strong> The MCP never explores your vault without explicit instruction. No background scanning, no unsolicited responses, no &ldquo;smart&rdquo; auto-discovery.</p><p><strong>Promise:</strong> Instant startup, sub-second queries, no model loading delays.</p><p><strong>Promise:</strong></p><ul><li>Your book content never leaves your machine</li><li>Only text chunks are embedded via API (no storage on Google&rsquo;s side)</li><li>Works entirely offline after initial embedding</li><li>No vendor lock-in—bring your own books</li></ul><h3 id=what-it-is>What it is</h3><p>✅ <strong>Latency:</strong> Sub-second query responses
+</code></pre><p><strong>The Map ≠ Territory principle:</strong> Navigate with metadata first, access content only when direction is clear.</p>
+<h3 id="2-delta-updates">2. Delta Updates</h3>
+<p>No full reindexing: The system watches your book folder and only processes what changed.</p>
+<p><strong>Promise:</strong> When you add a new book, only that book gets processed. When you remove one, only that entry gets deleted. No waiting for full reindexing.</p>
+<p><strong>Promise:</strong> The MCP never explores your vault without explicit instruction. No background scanning, no unsolicited responses, no &ldquo;smart&rdquo; auto-discovery.</p>
+<p><strong>Promise:</strong> Instant startup, sub-second queries, no model loading delays.</p>
+<p><strong>Promise:</strong></p>
+<ul>
+<li>Your book content never leaves your machine</li>
+<li>Only text chunks are embedded via API (no storage on Google&rsquo;s side)</li>
+<li>Works entirely offline after initial embedding</li>
+<li>No vendor lock-in—bring your own books</li>
+</ul>
+<h3 id="what-it-is">What it is</h3>
+<p>✅ <strong>Latency:</strong> Sub-second query responses
 ✅ <strong>Privacy:</strong> Local-first, your data stays yours
 ✅ <strong>Efficiency:</strong> Only indexes what changed
 ✅ <strong>Clarity:</strong> Asks for clarification when uncertain
-✅ <strong>Simplicity:</strong> Single metadata file for navigation</p><h3 id=what-it-is-not>What it is not</h3><p>❌ Not a chat interface
+✅ <strong>Simplicity:</strong> Single metadata file for navigation</p>
+<h3 id="what-it-is-not">What it is not</h3>
+<p>❌ Not a chat interface
 ❌ Not cloud-dependent
 ❌ Not a general-purpose MCP
 ❌ Not trying to be &ldquo;smart&rdquo; beyond navigation
-❌ No automatic exploration without explicit invocation</p><p><a href=https://github.com/nonlinear/personal-library>Github repository</a></p><a href=javascript:void(0) class="curtain-credits credits-close"></a></article><aside id=credits><a href=javascript:void(0) class="mice credits-close"></a><div id=qrdisplay></div><h2>Personal Library MCP</h2><p class=date>In draft since 9 months ago</p><div class=description>BYOB (Bring Your Own Books) local MCP so you can consult your library as you build your projects</div><section class=tags><a class=tooltip data-tooltip-id=microlink>Microlink</a><div class=popover id=microlink style=display:none><p>Structured and normalized data from Open Graph, Microdata, RDFa, Twitter Cards, JSON-LD, HTML, and more</p><a href=https://microlink.io class=actions target=_blank rel=noopener>Visit page</a></div><a class=tooltip data-tooltip-id=qrcode.min>QRCode</a><div class=popover id=qrcode.min style=display:none><p>A JavaScript library for generating QR codes in client-side web applications</p><a href=https://davidshimjs.github.io/qrcodejs/ class=actions target=_blank rel=noopener>Visit page</a></div><a class=tooltip data-tooltip-id=tippy.min>Tippy</a><div class=popover id=tippy.min style=display:none><p>A lightweight, highly customizable tooltip and popover library powered by Popper.js</p><a href=https://atomiks.github.io/tippyjs/ class=actions target=_blank rel=noopener>Visit page</a></div></section><section class=references></section><section class=share><a href=javascript:void(0) id=share>Share this page</a>
-<a href=https://nonlinear.nyc/>About nonlinear</a></section></div></div><script src=https://nonlinear.nyc/js/global/qrcode.min.js></script><script>var qrcode=new QRCode(document.getElementById("qrdisplay"),{text:"https://nonlinear.nyc/ideas/personal-library/",width:100,height:100,colorDark:"#000000",colorLight:"#ffffcc",correctLevel:QRCode.CorrectLevel.H})</script><script>document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector("main.container");document.querySelectorAll(".credits-open").forEach(t=>{t.addEventListener("click",t=>{t.preventDefault(),e.classList.add("open-credits")})}),document.querySelectorAll(".credits-close").forEach(t=>{t.addEventListener("click",t=>{t.preventDefault(),e.classList.remove("open-credits")})})})</script><script>navigator.share&&(document.getElementById("share").style.display="block",document.getElementById("share").addEventListener("click",async()=>{try{await navigator.share({title:document.title,text:"Check this out!",url:window.location.href})}catch(e){console.error("Error sharing:",e)}}))</script></aside></main><script>document.addEventListener("DOMContentLoaded",()=>{const e=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent);e&&setTimeout(()=>{window.scrollTo(0,1)},100)})</script><script>document.documentElement.classList.remove("no-js"),document.documentElement.classList.add("js")</script><script src=https://nonlinear.nyc/js/global/popper.min.js></script><script src=https://nonlinear.nyc/js/global/tippy-bundle.umd.min.js></script></body></html>
+❌ No automatic exploration without explicit invocation</p>
+<p><a href="https://github.com/nonlinear/personal-library">Github repository</a></p>
+
+                    
+                    <a href="javascript:void(0)" class="curtain-credits credits-close"></a>
+            </article>
+            <aside id="credits">
+  <a href="javascript:void(0)" class="mice credits-close"></a>
+  <div id="qrdisplay"></div>
+  <h2>Personal Library MCP</h2>
+  <p class="date">
+    
+      
+    
+    
+    
+      In draft since 10 months ago
+    
+  </p>
+    <div class="description">BYOB (Bring Your Own Books) local MCP so you can consult your library as you build your projects</div>
+
+    
+
+    
+    
+    
+
+    
+    
+    
+
+    
+
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+
+    <section class="tags">
+      
+      <a class="tooltip" data-tooltip-id="microlink">Microlink</a>
+
+      <div class="popover" id="microlink" style="display: none">
+        
+        <p>Structured and normalized data from Open Graph, Microdata, RDFa, Twitter Cards, JSON-LD, HTML, and more</p>
+        
+
+        
+        <a href="https://microlink.io" class="actions" target="_blank" rel="noopener">Visit page</a>
+        
+      </div>
+      
+      <a class="tooltip" data-tooltip-id="qrcode.min">QRCode</a>
+
+      <div class="popover" id="qrcode.min" style="display: none">
+        
+        <p>A JavaScript library for generating QR codes in client-side web applications</p>
+        
+
+        
+        <a href="https://davidshimjs.github.io/qrcodejs/" class="actions" target="_blank" rel="noopener">Visit page</a>
+        
+      </div>
+      
+      <a class="tooltip" data-tooltip-id="tippy.min">Tippy</a>
+
+      <div class="popover" id="tippy.min" style="display: none">
+        
+        <p>A lightweight, highly customizable tooltip and popover library powered by Popper.js</p>
+        
+
+        
+        <a href="https://atomiks.github.io/tippyjs/" class="actions" target="_blank" rel="noopener">Visit page</a>
+        
+      </div>
+      
+    </section>
+    <section class="references">
+      
+    </section>
+
+
+    <section class="share">
+      <a href="javascript:void(0)" id="share">
+        Share this page</a>
+        
+        <a href="http://localhost:1319/">
+          About nonlinear
+        </a>
+      </section>
+    </div>
+
+
+  </div>
+  <script src="http://localhost:1319/js/global/qrcode.min.js"></script>
+<script>
+    var qrcode = new QRCode(document.getElementById("qrdisplay"), {
+        text: "http:\/\/localhost:1319\/ideas\/personal-library\/",
+        width: 100,
+        height: 100,
+        colorDark: "#000000",
+        colorLight: "#ffffcc",
+        correctLevel: QRCode.CorrectLevel.H,
+    });
+</script>
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const container = document.querySelector("main.container");
+
+      document.querySelectorAll(".credits-open").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          container.classList.add("open-credits");
+        });
+      });
+
+      document.querySelectorAll(".credits-close").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          container.classList.remove("open-credits");
+        });
+      });
+    });
+  </script>
+  <script>
+    if (navigator.share) {
+      document.getElementById("share").style.display = "block";
+      document.getElementById("share").addEventListener("click", async () => {
+        try {
+          await navigator.share({
+            title: document.title,
+            text: "Check this out!",
+            url: window.location.href,
+          });
+        } catch (err) {
+          console.error("Error sharing:", err);
+        }
+      });
+    }
+  </script>
+</aside>
+
+        </main>
+
+
+
+      <script>
+          document.addEventListener("DOMContentLoaded", () => {
+              const isMobile = /iPhone|iPad|iPod|Android/i.test(
+                  navigator.userAgent,
+              );
+
+              if (isMobile) {
+                  setTimeout(() => {
+                      window.scrollTo(0, 1);
+                  }, 100);
+              }
+          });
+      </script>
+
+      
+
+  
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+<script>
+  document.documentElement.classList.remove("no-js");
+  document.documentElement.classList.add("js");
+</script>
+
+
+
+
+  <script src="http://localhost:1319/js/global/popper.min.js"></script>
+  <script src="http://localhost:1319/js/global/tippy-bundle.umd.min.js"></script>
+
+
+
+
+
+    </body>
+
+
+</html>
+
